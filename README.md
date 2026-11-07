@@ -1,11 +1,8 @@
+# Hi, My Name is Ahmad
 
+   ### CompTIA A+ and Tech+ certified, looking for an entry-level help desk or IT support role
 
-# Hi, My Name Is Ahmad 
-
-## CompTIA Tech+ and A+ Certified • Passionate About Technology, Automation, and Continuous Learning
-
-I'm an aspiring IT professional with a passion for troubleshooting technology, automating tasks with PowerShell, and learning how modern systems, networks, and cloud environments operate.
-
+   I build hands-on IT labs to practice Windows administration, PowerShell automation, networking, and help desk ticketing.
 Currently focused on:
 - Windows Administration
 - PowerShell Scripting
